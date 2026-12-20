@@ -1,0 +1,29 @@
+# ARA 2720 — Tracker · Amphibians
+# Local-first: keep personal field records and exports out of git
+*.local.json
+*.local.md
+exports/
+field-notes/
+recordings/
+photos/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / tooling (tests run with plain node, no install needed)
+node_modules/
+npm-debug.log*
+coverage/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
